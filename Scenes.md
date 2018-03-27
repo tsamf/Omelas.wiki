@@ -2,7 +2,7 @@
 Connected to: The Bridge
 
 ## The Bridge
-Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes/#green-fields)
+Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes/#green-fields) <br>
 Characters: The Guard
 ## Green Fields
 
