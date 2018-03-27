@@ -1,5 +1,5 @@
 ## The Stranger
-
+![The Stranger Sprite](http://i68.tinypic.com/14cfhfo.png)
 ## The Guard 
 ![The Guard Sprite](http://i67.tinypic.com/1zvrcxu.png)
 ## The Family
