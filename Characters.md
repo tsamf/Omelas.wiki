@@ -1,9 +1,9 @@
 ## The Stranger
 
 ## The Guard 
-
+![The Guard Sprite](http://i68.tinypic.com/20u93l2.png)
 ## The Family
-
+![The Family Sprite](http://i68.tinypic.com/20u93l2.png)
 ## The Librarian
 
 ## The Flute Player
