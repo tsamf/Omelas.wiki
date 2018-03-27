@@ -12,5 +12,7 @@ Connected to:[The Bridge](https://github.com/tsamf/Omelas/wiki/Scenes/#the-bridg
 Characters: [The Family](https://github.com/tsamf/Omelas/wiki/Characters#the-family)
 
 ## The Library
+Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes#green-fields) <br>
+Characters: [The Librarian](https://github.com/tsamf/Omelas/wiki/Characters#the-librarian)
 
 ## The Plaza 
