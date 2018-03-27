@@ -15,4 +15,7 @@ Characters: [The Family](https://github.com/tsamf/Omelas/wiki/Characters#the-fam
 Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes#green-fields) <br>
 Characters: [The Librarian](https://github.com/tsamf/Omelas/wiki/Characters#the-librarian)
 
-## The Plaza 
+## The Plaza
+Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes#green-fields) <br>
+Characters: [The Flute Player](https://github.com/tsamf/Omelas/wiki/Characters#the-flute-player),
+[The Crowd](https://github.com/tsamf/Omelas/wiki/Characters#the-crowd)
