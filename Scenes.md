@@ -6,6 +6,10 @@ Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes/#green-
               [Leave Early Ending](https://github.com/tsamf/Omelas/wiki/Endings#leave-early)<br>
 Characters: [The Guard](https://github.com/tsamf/Omelas/wiki/Characters#the-guard)
 ## Green Fields
+Connected to:[The Bridge](https://github.com/tsamf/Omelas/wiki/Scenes/#the-bridge),
+[The Library](https://github.com/tsamf/Omelas/wiki/Scenes#the-library),
+[The Plaza](https://github.com/tsamf/Omelas/wiki/Scenes#the-plaza) <br>
+Characters: [The Family](https://github.com/tsamf/Omelas/wiki/Characters#the-family)
 
 ## The Library
 
