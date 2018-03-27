@@ -9,3 +9,4 @@
 ## The Flute Player
 ![The Flute Player Sprite](http://i64.tinypic.com/o7lp51.png)
 ## The Crowd
+![The Crowd Sprite](http://i67.tinypic.com/mn0nip.png)
