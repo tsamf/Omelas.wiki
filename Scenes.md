@@ -1,5 +1,5 @@
 ## Start Screen
-Connected to: [The Bridge](https://github.com/tsamf/Omelas/wiki/Scenes/_edit#the-bridge)
+Connected to: [The Bridge](https://github.com/tsamf/Omelas/wiki/Scenes/#the-bridge)
 ![Screen](http://i68.tinypic.com/200ve3r.png)
 ## The Bridge
 Connected to: [Green Fields](https://github.com/tsamf/Omelas/wiki/Scenes/#green-fields) ,
