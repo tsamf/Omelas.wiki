@@ -1,4 +1,5 @@
 ## Start Screen
+Connected to: The Bridge
 
 ## The Bridge
 
